@@ -19,7 +19,9 @@ cp -r ~/dotfiles/.config/* ~/.config/
 hyprctl monitors
 
 -- Example ~/.config/hypr/local.lua
+
 -- Primary monitor at max refresh rate
+
 hl.monitor({
     output   = "DP-1",               -- Replace with your main monitor name
     mode     = "2560x1440@240",      -- Replace with your resolution@maxHz
@@ -28,6 +30,7 @@ hl.monitor({
 })
 
 -- Secondary monitor in portrait mode
+
 hl.monitor({
     output    = "DP-3",          -- Replace with your 2nd monitor name
     mode      = "2560x1440@100",      -- Replace with your 2nd monitor's mode
