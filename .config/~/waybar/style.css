@@ -1,0 +1,34 @@
+* {
+    font-family: "JetBrainsMono Nerd Font", "Noto Color Emoji", monospace;
+    font-size: 13px;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: #222222;
+    color: #bbbbbb;
+}
+
+#workspaces button {
+    padding: 0 8px;
+    color: #bbbbbb;
+    background: transparent;
+}
+
+#workspaces button.active {
+    background-color: #005577;
+    color: #eeeeee;
+}
+
+#window {
+    padding-left: 10px;
+    color: #eeeeee;
+}
+
+#cpu, #temperature, #memory, #network, #battery, #pulseaudio, #clock, #tray {
+    padding: 0 10px;
+    background-color: #222222;
+    color: #eeeeee;
+}
