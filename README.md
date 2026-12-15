@@ -36,5 +36,5 @@ hl.monitor({
     mode      = "2560x1440@100",     
     position  = "2560x0",          
 scale     = 1,
-transform = 1,                   -- Use 1 for 90° portrait, or 3 if upside-down
+transform = 1,                   
 })
