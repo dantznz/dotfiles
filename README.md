@@ -20,7 +20,7 @@ hyprctl monitors
 
 -- Example ~/.config/hypr/local.lua
 
--- Primary monitor at max refresh rate main landscape secondary portrait
+-- Primary monitor at max refresh rate landscape 
 
 hl.monitor({
     output   = "DP-1",               
