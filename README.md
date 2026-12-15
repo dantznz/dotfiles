@@ -11,9 +11,9 @@ mv ~/.config/waybar ~/.config/waybar.bak 2>/dev/null
 # Clone and apply your dotfiles
 git clone https://github.com/dantznz/dotfiles
 
-mkdir -p ~/.config
-
 cp -r ~/dotfiles/.config/* ~/.config/
+
+or this can be done manually
 
 # Check your monitor names
 hyprctl monitors
