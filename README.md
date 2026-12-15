@@ -4,6 +4,7 @@ sudo pacman -S --needed hyprland foot fuzzel waybar mako hyprpolkitagent xdg-des
 
 # Back up any existing Hyprland/Waybar configs just in case
 mv ~/.config/hypr ~/.config/hypr.bak 2>/dev/null
+
 mv ~/.config/waybar ~/.config/waybar.bak 2>/dev/null
 
 # Clone and apply your dotfiles
