@@ -13,7 +13,7 @@ git clone https://github.com/dantznz/dotfiles
 
 cp -r ~/dotfiles/.config/* ~/.config/
 
-or this can be done manually
+or this can be done manually rest is up to you
 
 # Check your monitor names
 hyprctl monitors
