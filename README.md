@@ -38,3 +38,5 @@ hl.monitor({
 scale     = 1,
 transform = 1,
 })
+
+hl.bind("SUPER + V", hl.dsp.layout("orientationnext"))
