@@ -20,11 +20,11 @@ hyprctl monitors
 
 -- Example ~/.config/hypr/local.lua
 
--- Primary monitor at max refresh rate
+-- Primary monitor at max refresh rate main landscape secondary portrait
 
 hl.monitor({
-    output   = "DP-1",               -- Replace with your main monitor name
-    mode     = "2560x1440@240",      -- Replace with your resolution@maxHz
+    output   = "DP-1",               
+    mode     = "2560x1440@240",      
     position = "0x0",
     scale    = 1,
 })
@@ -32,9 +32,9 @@ hl.monitor({
 -- Secondary monitor in portrait mode
 
 hl.monitor({
-    output    = "DP-3",          -- Replace with your 2nd monitor name
-    mode      = "2560x1440@100",      -- Replace with your 2nd monitor's mode
-    position  = "2560x0",            -- Set X offset to your primary monitor's width (e.g. "2560x0" or "1920x0")
+    output    = "DP-3",          
+    mode      = "2560x1440@100",     
+    position  = "2560x0",          
 scale     = 1,
 transform = 1,                   -- Use 1 for 90° portrait, or 3 if upside-down
 })
