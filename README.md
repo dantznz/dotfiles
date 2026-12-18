@@ -43,4 +43,16 @@ scale     = 1,
 transform = 1,
 })
 
-hl.bind("SUPER + V", hl.dsp.layout("orientationnext"))
+SUPER + d = Menu
+SUPER + return = terminal
+SUPER + e = file manager
+SUPER + j = cycle window next
+SUPER + k = cycle window prev
+SUPER + h = resize window +
+SUPER + l = resize window -
+SUPER + space = toggle window float
+SUPER + f = toggle window full screen
+SUPER + q = kill window
+SUPER + shift + q = logout
+SUPER + Shift + Return = switch layout
+SUPER + V orientation next
