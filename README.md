@@ -70,3 +70,22 @@ SUPER + shift + q = logout
 SUPER + Shift + Return = switch layout
 
 SUPER + V orientation next
+
+SUPER + comma = monitor focus left
+
+SUPER + period = monitor focus right
+
+SUPER + shift + comma = move focused window to monitor left
+
+SUPER + shift + period = move focused window to monitor right
+
+SUPER + 1-9 = switch workspaces 1-9
+
+SUPER + mouse scroll up = switch workspace up
+
+SUPER + mouse scroll down = switch workspace down
+
+SUPER + left click = grab window
+
+SUPER + right click = resize window
+
