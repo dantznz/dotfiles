@@ -19,7 +19,7 @@ local menu        = "fuzzel"
 -------------------
 hl.on("hyprland.start", function()
     hl.exec_cmd("waybar")
-    hl.exec_cmd("swaybg -i ~/.config/hypr/wallpaper.png -m fill")
+    hl.exec_cmd("swaybg -i ~/.config/hypr/wallpaper.jpg -m fill")
     hl.exec_cmd("mako")
     hl.exec_cmd("systemctl --user start hyprpolkitagent")
     hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
