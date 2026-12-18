@@ -1,6 +1,8 @@
 dotfiles for dwm like setup using hyprland, provides a basic setup and leaves the rest up to the user
 
-sudo pacman -S --needed hyprland foot thunar fuzzel waybar mako hyprpolkitagent xdg-desktop-portal-hyprland xdg-desktop-portal-gtk qt6-wayland grim slurp wl-clipboard ttf-jetbrains-mono-nerd noto-fonts-emoji github-cli hyprland-guiutils 
+sudo pacman -S --needed hyprland foot thunar fuzzel waybar mako hyprpolkitagent xdg-desktop-portal-hyprland xdg-desktop-portal-gtk qt6-wayland grim slurp wl-clipboard ttf-jetbrains-mono-nerd noto-fonts-emoji github-cli hyprland-guiutils
+
+paru -S xembedsniproxy
 
 
 # Back up any existing Hyprland/Waybar configs just in case
