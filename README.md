@@ -43,6 +43,8 @@ scale     = 1,
 transform = 1,
 })
 
+### HOTKEYS
+
 SUPER + d = Menu
 
 SUPER + return = terminal
