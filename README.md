@@ -6,12 +6,6 @@ Recommended for window behaviour in wine if not used remove hl.exec_cmd("xembeds
 
 paru -S xembedsniproxy
 
-
-# Back up any existing Hyprland/Waybar configs just in case
-mv ~/.config/hypr ~/.config/hypr.bak
-
-mv ~/.config/waybar ~/.config/waybar.bak
-
 # Clone and apply your dotfiles
 git clone https://github.com/dantznz/dotfiles
 
