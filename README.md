@@ -43,7 +43,7 @@ scale     = 1,
 transform = 1,
 })
 
-### HOTKEYS
+# HOTKEYS
 
 SUPER + d = Menu
 
