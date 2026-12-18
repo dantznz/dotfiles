@@ -2,7 +2,7 @@ dotfiles for dwm like setup using hyprland, provides a basic setup and leaves th
 
 sudo pacman -S --needed hyprland foot thunar fuzzel waybar mako hyprpolkitagent xdg-desktop-portal-hyprland xdg-desktop-portal-gtk qt6-wayland grim slurp wl-clipboard ttf-jetbrains-mono-nerd noto-fonts-emoji github-cli hyprland-guiutils
 
-# Recommended for window behaviour in wine if not used remove hl.exec_cmd("xembedsniproxy") from hyprland.lua
+Recommended for window behaviour in wine if not used remove hl.exec_cmd("xembedsniproxy") from hyprland.lua
 
 paru -S xembedsniproxy
 
