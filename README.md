@@ -19,7 +19,7 @@ cp -r ~/dotfiles/.config/* ~/.config/
 
 or this can be done manually rest is up to you
 
-wallpaper.png in .config/hypr/ is the default that will be loaded unless otherwise specified
+wallpaper.jpg in .config/hypr/ is the default that will be loaded unless otherwise specified
 
 # Check your monitor names
 hyprctl monitors
