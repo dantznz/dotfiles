@@ -94,8 +94,8 @@ hl.bind(mainMod .. " + E", 		hl.dsp.exec_cmd("thunar"))
 -- Master/Stack Navigation & Resizing
 hl.bind(mainMod .. " + J",              hl.dsp.layout("cyclenext"))
 hl.bind(mainMod .. " + K",              hl.dsp.layout("cycleprev"))
-hl.bind(mainMod .. " + H",              hl.dsp.layout("splitratio -0.05"))
-hl.bind(mainMod .. " + L",              hl.dsp.layout("splitratio +0.05"))
+hl.bind(mainMod .. " + H", 		hl.dsp.layout("mfact -0.05"))
+hl.bind(mainMod .. " + L", 		hl.dsp.layout("mfact +0.05"))
 hl.bind(mainMod .. " + Space",          hl.dsp.window.float("toggle"))
 hl.bind(mainMod .. " + F",              hl.dsp.window.fullscreen(0))
 
