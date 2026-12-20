@@ -15,7 +15,7 @@ or this can be done manually rest is up to you
 
 wallpaper.jpg in .config/hypr/ is the default that will be loaded unless otherwise specified
 
-# Set up monitors, example
+# Set up monitors if you have more than one
 hyprctl monitors
 
 -- Example ~/.config/hypr/local.lua
